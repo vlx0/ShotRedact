@@ -1,0 +1,1 @@
+"""ShotRedact · darkshade · MIT."""
